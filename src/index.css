@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes floatUp {
+  0% { transform: translateY(0) scale(0.8); opacity: 1; }
+  100% { transform: translateY(-180px) scale(1.4); opacity: 0; }
+}
+
+.animate-float-up {
+  animation: floatUp 2.2s ease-out forwards;
+}
